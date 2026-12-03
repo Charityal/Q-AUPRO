@@ -261,17 +261,6 @@ python dump_detectors.py --detector vae_recon  --dataset mvtec
 - The dumps were produced with a single checkpoint per dataset. The defect is a property of the
   metric, so it does not depend on which checkpoint you use, only on the shape of the maps.
 
-## Citation
-
-```bibtex
-@inproceedings{zhang2026qaupro,
-  title     = {Monotone Invariance and Finite-Grid Bias in Pixel-Level {AUPRO}
-               with a Quantile-Threshold Remedy},
-  author    = {Zhang, Huaiqi and Huang, Yang},
-  booktitle = {<venue to be added>},
-  year      = {2026}
-}
-```
 
 ## License
 

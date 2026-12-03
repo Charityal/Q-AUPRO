@@ -1,0 +1,7 @@
+# Core dependencies for the metric side (CPU only).
+# Everything except the trajectory dumps runs without a GPU.
+numpy>=1.23
+scipy>=1.9
+scikit-image>=0.19
+scikit-learn>=1.1
+pandas>=1.5

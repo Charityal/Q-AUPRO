@@ -1,0 +1,6 @@
+# Additional dependencies for regenerating the trajectory dumps from scratch
+# (dump_trajectory.py / dump_detectors.py).  Not needed if you download the
+# precomputed artefacts.
+torch>=2.1
+torchvision>=0.16
+diffusers>=0.25
